@@ -44,33 +44,23 @@ Siga os passos abaixo para rodar o projeto localmente:
 
 * É necessário ter composer, php, node e laravel instalado para que o projeto funcione.
 
-
 ```bash
 # Clone o repositório
-git clone https://github.com/seu-usuario/seu-repositorio.git
+git clone https://github.com/gpsilva895/Clone-do-Twitter
 
 # Acesse a pasta do projeto
-cd nome-do-projeto
+No Visual Code por exemplo, vá em file, open folder e então escolha a pasta Clone-do-Twitter
 
-# Instale as dependências
-composer install
+# No Dbeaver
+Faça a conexeção com o banco de dados
 
-# Copie o arquivo de ambiente
-cp .env.example .env
-
-# Gere a chave da aplicação
-php artisan key:generate
-```
-
-Configure o banco de dados no arquivo `.env`.
-
-```bash
-# Execute as migrations
-php artisan migrate
-```
+# Rode
+Use o composer run dev no terminal para abrir
 
 Acesse no navegador:
 http://127.0.0.1:8000
+
+```
 
 ---
 

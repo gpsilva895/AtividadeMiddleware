@@ -78,6 +78,7 @@
                 <a href="{{ route('welcome') }}" class="btn">Home</a>
                 <a href="{{ route('login') }}" class="btn">Login</a>
                 <a href="{{ route('cadastro') }}" class="btn">Cadastro</a>
+                <a href="{{ route('middleware') }}" class="btn">Middleware</a>
             </div>
         </nav>
     </header>
